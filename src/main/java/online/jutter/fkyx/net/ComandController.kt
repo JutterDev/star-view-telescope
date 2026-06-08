@@ -23,13 +23,11 @@ class ComandController {
         value = ["info"],
         method = [RequestMethod.GET],
     )
-    fun info() = createWrapperResponse {
-        TelescopeInfo(
-            name = telescopeName ?: "unnamed",
-            lat = 0f,
-            lon = 0f,
-        )
-    }
+    fun info() = TelescopeInfo(
+        name = telescopeName ?: "unnamed",
+        lat = 0f,
+        lon = 0f,
+    )
 }
 
 data class TelescopeInfo(
